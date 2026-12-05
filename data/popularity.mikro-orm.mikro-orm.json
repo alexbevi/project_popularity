@@ -1,0 +1,30 @@
+[
+  {
+    "name": "MikroORM",
+    "language": "JavaScript",
+    "type": "ORM",
+    "repo": "mikro-orm/mikro-orm",
+    "npm": "mikro-orm",
+    "nuget": null,
+    "rubygems": null,
+    "crates": null,
+    "pypi": null,
+    "maven": null,
+    "stars": 9285,
+    "forks": 713,
+    "contributors_count": 377,
+    "closed_issues": 3384,
+    "avg_pr_merge_days": 0.23677901234567902,
+    "merged_prs_last_6mo": 75,
+    "releases_count": 100,
+    "release_frequency_per_year": 45.489391070122444,
+    "stackoverflow_total_questions": 0,
+    "stackoverflow_recent_questions_last_6mo": 0,
+    "discussions_count": 30,
+    "discussions_recent_activity_last_6mo": 0,
+    "weekly_downloads": 1268177,
+    "dependents": 16788,
+    "index": 6.819457,
+    "timestamp": "2026-12-05T11:58:49.291Z"
+  }
+]

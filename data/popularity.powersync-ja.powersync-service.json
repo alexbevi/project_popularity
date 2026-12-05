@@ -1,0 +1,30 @@
+[
+  {
+    "name": "PowerSync",
+    "language": "JavaScript",
+    "type": "Framework",
+    "repo": "powersync-ja/powersync-service",
+    "npm": "powersync",
+    "nuget": null,
+    "rubygems": null,
+    "crates": null,
+    "pypi": null,
+    "maven": null,
+    "stars": 410,
+    "forks": 62,
+    "contributors_count": 34,
+    "closed_issues": 74,
+    "avg_pr_merge_days": 3.6220729166666668,
+    "merged_prs_last_6mo": 90,
+    "releases_count": 98,
+    "release_frequency_per_year": 220.7570273112018,
+    "stackoverflow_total_questions": 0,
+    "stackoverflow_recent_questions_last_6mo": 0,
+    "discussions_count": 30,
+    "discussions_recent_activity_last_6mo": 11,
+    "weekly_downloads": 15972,
+    "dependents": 7,
+    "index": 4.025804,
+    "timestamp": "2026-12-05T11:58:04.516Z"
+  }
+]

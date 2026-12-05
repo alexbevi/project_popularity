@@ -1,0 +1,30 @@
+[
+  {
+    "name": "FormIO",
+    "language": "JavaScript",
+    "type": "Other",
+    "repo": "formio/formio",
+    "npm": "formio",
+    "nuget": null,
+    "rubygems": null,
+    "crates": null,
+    "pypi": null,
+    "maven": null,
+    "stars": 2326,
+    "forks": 769,
+    "contributors_count": 89,
+    "closed_issues": 0,
+    "avg_pr_merge_days": 2.7209198446327676,
+    "merged_prs_last_6mo": 23,
+    "releases_count": 0,
+    "release_frequency_per_year": null,
+    "stackoverflow_total_questions": 177,
+    "stackoverflow_recent_questions_last_6mo": 0,
+    "discussions_count": 0,
+    "discussions_recent_activity_last_6mo": 0,
+    "weekly_downloads": 7246,
+    "dependents": 61,
+    "index": 4.471044,
+    "timestamp": "2026-12-05T11:58:19.875Z"
+  }
+]

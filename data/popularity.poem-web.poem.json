@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Poem",
+    "language": "Rust",
+    "type": "Framework",
+    "repo": "poem-web/poem",
+    "npm": null,
+    "nuget": null,
+    "rubygems": null,
+    "crates": "poem",
+    "pypi": null,
+    "maven": null,
+    "stars": 4469,
+    "forks": 365,
+    "contributors_count": 155,
+    "closed_issues": 0,
+    "avg_pr_merge_days": 12.223219300242862,
+    "merged_prs_last_6mo": 37,
+    "releases_count": 2,
+    "release_frequency_per_year": 46.16106991827582,
+    "stackoverflow_total_questions": 8,
+    "stackoverflow_recent_questions_last_6mo": 0,
+    "discussions_count": 30,
+    "discussions_recent_activity_last_6mo": 0,
+    "weekly_downloads": 0,
+    "dependents": 2443,
+    "index": 4.321274,
+    "timestamp": "2026-12-05T11:58:46.670Z"
+  }
+]
