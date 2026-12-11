@@ -1,0 +1,30 @@
+[
+  {
+    "name": "OData",
+    "language": "C#",
+    "type": "Library",
+    "repo": "OData/AspNetCoreOData",
+    "npm": null,
+    "nuget": "Microsoft.OData.Core",
+    "rubygems": null,
+    "crates": null,
+    "pypi": null,
+    "maven": null,
+    "stars": 501,
+    "forks": 183,
+    "contributors_count": 62,
+    "closed_issues": 487,
+    "avg_pr_merge_days": 8.894609732625886,
+    "merged_prs_last_6mo": 35,
+    "releases_count": 50,
+    "release_frequency_per_year": 8.640965138436107,
+    "stackoverflow_total_questions": 7632,
+    "stackoverflow_recent_questions_last_6mo": 0,
+    "discussions_count": 30,
+    "discussions_recent_activity_last_6mo": 1,
+    "weekly_downloads": 4469116,
+    "dependents": 0,
+    "index": 4.22865,
+    "timestamp": "2026-12-11T19:34:44.323Z"
+  }
+]

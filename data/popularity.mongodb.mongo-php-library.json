@@ -1,0 +1,30 @@
+[
+  {
+    "name": "mongo-php-library",
+    "language": "PHP",
+    "type": "Driver",
+    "repo": "mongodb/mongo-php-library",
+    "npm": null,
+    "nuget": null,
+    "rubygems": null,
+    "crates": null,
+    "pypi": null,
+    "maven": null,
+    "stars": 1616,
+    "forks": 269,
+    "contributors_count": 61,
+    "closed_issues": 368,
+    "avg_pr_merge_days": 1.2267408459595959,
+    "merged_prs_last_6mo": 88,
+    "releases_count": 74,
+    "release_frequency_per_year": 6.181664906268087,
+    "stackoverflow_total_questions": 175154,
+    "stackoverflow_recent_questions_last_6mo": 9,
+    "discussions_count": 0,
+    "discussions_recent_activity_last_6mo": 0,
+    "weekly_downloads": 1476905,
+    "dependents": 22622,
+    "index": 6.410985,
+    "timestamp": "2026-12-11T19:34:01.891Z"
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "name": "laravel-mongodb",
+    "language": "PHP",
+    "type": "Framework",
+    "repo": "mongodb/laravel-mongodb",
+    "npm": null,
+    "nuget": null,
+    "rubygems": null,
+    "crates": null,
+    "pypi": null,
+    "maven": null,
+    "stars": 7054,
+    "forks": 1431,
+    "contributors_count": 227,
+    "closed_issues": 0,
+    "avg_pr_merge_days": 2.2450952515015015,
+    "merged_prs_last_6mo": 74,
+    "releases_count": 100,
+    "release_frequency_per_year": 10.21366650758653,
+    "stackoverflow_total_questions": 175154,
+    "stackoverflow_recent_questions_last_6mo": 9,
+    "discussions_count": 30,
+    "discussions_recent_activity_last_6mo": 1,
+    "weekly_downloads": 221061,
+    "dependents": 18,
+    "index": 5.209299,
+    "timestamp": "2026-12-11T19:34:26.206Z"
+  }
+]

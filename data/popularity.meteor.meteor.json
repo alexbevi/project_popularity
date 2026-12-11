@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Meteor",
+    "language": "JavaScript",
+    "type": "Framework",
+    "repo": "meteor/meteor",
+    "npm": "meteor",
+    "nuget": null,
+    "rubygems": null,
+    "crates": null,
+    "pypi": null,
+    "maven": null,
+    "stars": 44783,
+    "forks": 5288,
+    "contributors_count": 1002,
+    "closed_issues": 9248,
+    "avg_pr_merge_days": 6.040047100051441,
+    "merged_prs_last_6mo": 72,
+    "releases_count": 31,
+    "release_frequency_per_year": 120.1426848938767,
+    "stackoverflow_total_questions": 29005,
+    "stackoverflow_recent_questions_last_6mo": 0,
+    "discussions_count": 30,
+    "discussions_recent_activity_last_6mo": 7,
+    "weekly_downloads": 5414,
+    "dependents": 50364,
+    "index": 6.841044,
+    "timestamp": "2026-12-11T19:35:03.862Z"
+  }
+]

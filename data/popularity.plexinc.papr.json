@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Papr",
+    "language": "JavaScript",
+    "type": "Library",
+    "repo": "plexinc/papr",
+    "npm": "papr",
+    "nuget": null,
+    "rubygems": null,
+    "crates": null,
+    "pypi": null,
+    "maven": null,
+    "stars": 501,
+    "forks": 24,
+    "contributors_count": 26,
+    "closed_issues": 54,
+    "avg_pr_merge_days": 2.101364989177491,
+    "merged_prs_last_6mo": 77,
+    "releases_count": 12,
+    "release_frequency_per_year": 3.9071822188393353,
+    "stackoverflow_total_questions": 0,
+    "stackoverflow_recent_questions_last_6mo": 0,
+    "discussions_count": 0,
+    "discussions_recent_activity_last_6mo": 0,
+    "weekly_downloads": 42261,
+    "dependents": 80,
+    "index": 4.37822,
+    "timestamp": "2026-12-11T19:35:02.059Z"
+  }
+]

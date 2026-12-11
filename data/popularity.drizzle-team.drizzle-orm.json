@@ -1,0 +1,30 @@
+[
+  {
+    "name": "drizzle-orm",
+    "language": "JavaScript",
+    "type": "ORM",
+    "repo": "drizzle-team/drizzle-orm",
+    "npm": "drizzle-orm",
+    "nuget": null,
+    "rubygems": null,
+    "crates": null,
+    "pypi": null,
+    "maven": null,
+    "stars": 36665,
+    "forks": 1838,
+    "contributors_count": 137,
+    "closed_issues": 2539,
+    "avg_pr_merge_days": 4.4794361348528,
+    "merged_prs_last_6mo": 78,
+    "releases_count": 100,
+    "release_frequency_per_year": 43.782984371948594,
+    "stackoverflow_total_questions": 84,
+    "stackoverflow_recent_questions_last_6mo": 1,
+    "discussions_count": 30,
+    "discussions_recent_activity_last_6mo": 2,
+    "weekly_downloads": 53624038,
+    "dependents": 173904,
+    "index": 8.118183,
+    "timestamp": "2026-12-11T19:33:43.613Z"
+  }
+]

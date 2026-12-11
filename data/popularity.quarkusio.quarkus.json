@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Quarkus",
+    "language": "Java",
+    "type": "Framework",
+    "repo": "quarkusio/quarkus",
+    "npm": null,
+    "nuget": null,
+    "rubygems": null,
+    "crates": null,
+    "pypi": null,
+    "maven": null,
+    "stars": 16033,
+    "forks": 3414,
+    "contributors_count": 1600,
+    "closed_issues": 19425,
+    "avg_pr_merge_days": 1.335653996101365,
+    "merged_prs_last_6mo": 95,
+    "releases_count": 100,
+    "release_frequency_per_year": 96.57101532866264,
+    "stackoverflow_total_questions": 4867,
+    "stackoverflow_recent_questions_last_6mo": 2,
+    "discussions_count": 30,
+    "discussions_recent_activity_last_6mo": 3,
+    "weekly_downloads": 0,
+    "dependents": 0,
+    "index": 3.39256,
+    "timestamp": "2026-12-11T19:34:57.220Z"
+  }
+]

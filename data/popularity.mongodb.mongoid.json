@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Mongoid",
+    "language": "Ruby",
+    "type": "ODM",
+    "repo": "mongodb/mongoid",
+    "npm": null,
+    "nuget": null,
+    "rubygems": "mongoid",
+    "crates": null,
+    "pypi": null,
+    "maven": null,
+    "stars": 3901,
+    "forks": 1390,
+    "contributors_count": 570,
+    "closed_issues": 0,
+    "avg_pr_merge_days": 6.250448526483474,
+    "merged_prs_last_6mo": 65,
+    "releases_count": 100,
+    "release_frequency_per_year": 13.287808992739564,
+    "stackoverflow_total_questions": 4727,
+    "stackoverflow_recent_questions_last_6mo": 0,
+    "discussions_count": 30,
+    "discussions_recent_activity_last_6mo": 0,
+    "weekly_downloads": 968203,
+    "dependents": 23941,
+    "index": 6.672517,
+    "timestamp": "2026-12-11T19:34:23.009Z"
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "name": "mongo-ruby-driver",
+    "language": "Ruby",
+    "type": "Driver",
+    "repo": "mongodb/mongo-ruby-driver",
+    "npm": null,
+    "nuget": null,
+    "rubygems": "mongo",
+    "crates": null,
+    "pypi": null,
+    "maven": null,
+    "stars": 1423,
+    "forks": 539,
+    "contributors_count": 212,
+    "closed_issues": 0,
+    "avg_pr_merge_days": 4.497646276595745,
+    "merged_prs_last_6mo": 68,
+    "releases_count": 100,
+    "release_frequency_per_year": 9.328903359616346,
+    "stackoverflow_total_questions": 175154,
+    "stackoverflow_recent_questions_last_6mo": 9,
+    "discussions_count": 17,
+    "discussions_recent_activity_last_6mo": 0,
+    "weekly_downloads": 2079225,
+    "dependents": 23217,
+    "index": 6.47861,
+    "timestamp": "2026-12-11T19:33:57.645Z"
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Elsa",
+    "language": "C#",
+    "type": "Library",
+    "repo": "elsa-workflows/elsa-core",
+    "npm": null,
+    "nuget": "Elsa",
+    "rubygems": null,
+    "crates": null,
+    "pypi": null,
+    "maven": null,
+    "stars": 7952,
+    "forks": 1540,
+    "contributors_count": 364,
+    "closed_issues": 0,
+    "avg_pr_merge_days": 0.6094464728904161,
+    "merged_prs_last_6mo": 97,
+    "releases_count": 100,
+    "release_frequency_per_year": 24.48927671457918,
+    "stackoverflow_total_questions": 109,
+    "stackoverflow_recent_questions_last_6mo": 0,
+    "discussions_count": 30,
+    "discussions_recent_activity_last_6mo": 1,
+    "weekly_downloads": 102124,
+    "dependents": 6,
+    "index": 5.013837,
+    "timestamp": "2026-12-11T19:34:30.427Z"
+  }
+]

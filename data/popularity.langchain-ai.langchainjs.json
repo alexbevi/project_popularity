@@ -1,0 +1,30 @@
+[
+  {
+    "name": "langchainjs",
+    "language": "JavaScript",
+    "type": "AI",
+    "repo": "langchain-ai/langchainjs",
+    "npm": "langchain",
+    "nuget": null,
+    "rubygems": null,
+    "crates": null,
+    "pypi": null,
+    "maven": null,
+    "stars": 18395,
+    "forks": 3525,
+    "contributors_count": 1148,
+    "closed_issues": 2747,
+    "avg_pr_merge_days": 1.1747539062499999,
+    "merged_prs_last_6mo": 80,
+    "releases_count": 100,
+    "release_frequency_per_year": 1261.9213854359357,
+    "stackoverflow_total_questions": 1973,
+    "stackoverflow_recent_questions_last_6mo": 7,
+    "discussions_count": 0,
+    "discussions_recent_activity_last_6mo": 0,
+    "weekly_downloads": 4351144,
+    "dependents": 53747,
+    "index": 7.631509,
+    "timestamp": "2026-12-11T19:33:44.537Z"
+  }
+]
