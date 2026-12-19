@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Prisma MongoDB",
+    "language": "JavaScript",
+    "type": "ORM",
+    "repo": "prisma/prisma",
+    "npm": "prisma",
+    "nuget": null,
+    "rubygems": null,
+    "crates": null,
+    "pypi": null,
+    "maven": null,
+    "stars": 47830,
+    "forks": 2620,
+    "contributors_count": 53,
+    "closed_issues": 0,
+    "avg_pr_merge_days": 0.7766446759259259,
+    "merged_prs_last_6mo": 90,
+    "releases_count": 100,
+    "release_frequency_per_year": 35.468854909279706,
+    "stackoverflow_total_questions": 3706,
+    "stackoverflow_recent_questions_last_6mo": 5,
+    "discussions_count": 30,
+    "discussions_recent_activity_last_6mo": 0,
+    "weekly_downloads": 27416056,
+    "dependents": 786957,
+    "index": 8.418047,
+    "timestamp": "2026-12-19T09:14:05.179Z"
+  }
+]

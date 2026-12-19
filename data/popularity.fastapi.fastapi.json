@@ -1,0 +1,30 @@
+[
+  {
+    "name": "FastAPI",
+    "language": "Python",
+    "type": "Framework",
+    "repo": "fastapi/fastapi",
+    "npm": null,
+    "nuget": null,
+    "rubygems": null,
+    "crates": null,
+    "pypi": "fastapi",
+    "maven": null,
+    "stars": 105529,
+    "forks": 10401,
+    "contributors_count": 907,
+    "closed_issues": 3564,
+    "avg_pr_merge_days": 0.19844698431069957,
+    "merged_prs_last_6mo": 72,
+    "releases_count": 100,
+    "release_frequency_per_year": 123.18429385420154,
+    "stackoverflow_total_questions": 7298,
+    "stackoverflow_recent_questions_last_6mo": 17,
+    "discussions_count": 30,
+    "discussions_recent_activity_last_6mo": 2,
+    "weekly_downloads": 139761873,
+    "dependents": 941457,
+    "index": 8.964173,
+    "timestamp": "2026-12-19T09:13:34.610Z"
+  }
+]

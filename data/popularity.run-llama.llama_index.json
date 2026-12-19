@@ -1,0 +1,30 @@
+[
+  {
+    "name": "llama_index",
+    "language": "Python",
+    "type": "AI",
+    "repo": "run-llama/llama_index",
+    "npm": null,
+    "nuget": null,
+    "rubygems": null,
+    "crates": null,
+    "pypi": "llama-index",
+    "maven": null,
+    "stars": 53300,
+    "forks": 8854,
+    "contributors_count": 2013,
+    "closed_issues": 0,
+    "avg_pr_merge_days": 2.5706141345427063,
+    "merged_prs_last_6mo": 49,
+    "releases_count": 100,
+    "release_frequency_per_year": 49.915870493326516,
+    "stackoverflow_total_questions": 320,
+    "stackoverflow_recent_questions_last_6mo": 2,
+    "discussions_count": 30,
+    "discussions_recent_activity_last_6mo": 1,
+    "weekly_downloads": 371910,
+    "dependents": 25153,
+    "index": 7.24825,
+    "timestamp": "2026-12-19T09:14:06.092Z"
+  }
+]

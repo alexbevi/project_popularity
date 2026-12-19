@@ -1,0 +1,30 @@
+[
+  {
+    "name": "mongoose",
+    "language": "JavaScript",
+    "type": "ODM",
+    "repo": "Automattic/mongoose",
+    "npm": "mongoose",
+    "nuget": null,
+    "rubygems": null,
+    "crates": null,
+    "pypi": null,
+    "maven": null,
+    "stars": 27441,
+    "forks": 4117,
+    "contributors_count": 1146,
+    "closed_issues": 11164,
+    "avg_pr_merge_days": 3.5203803294573657,
+    "merged_prs_last_6mo": 86,
+    "releases_count": 100,
+    "release_frequency_per_year": 83.1831805789299,
+    "stackoverflow_total_questions": 46575,
+    "stackoverflow_recent_questions_last_6mo": 2,
+    "discussions_count": 30,
+    "discussions_recent_activity_last_6mo": 0,
+    "weekly_downloads": 9195778,
+    "dependents": 5682804,
+    "index": 8.623232,
+    "timestamp": "2026-12-19T09:13:51.999Z"
+  }
+]

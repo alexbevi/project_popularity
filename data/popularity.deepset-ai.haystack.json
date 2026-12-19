@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Haystack",
+    "language": "Python",
+    "type": "AI",
+    "repo": "deepset-ai/haystack",
+    "npm": null,
+    "nuget": null,
+    "rubygems": null,
+    "crates": null,
+    "pypi": "farm-haystack",
+    "maven": null,
+    "stars": 27271,
+    "forks": 3619,
+    "contributors_count": 641,
+    "closed_issues": 4683,
+    "avg_pr_merge_days": 0.9576466503267973,
+    "merged_prs_last_6mo": 85,
+    "releases_count": 100,
+    "release_frequency_per_year": 59.179470498112444,
+    "stackoverflow_total_questions": 77,
+    "stackoverflow_recent_questions_last_6mo": 0,
+    "discussions_count": 30,
+    "discussions_recent_activity_last_6mo": 0,
+    "weekly_downloads": 10214,
+    "dependents": 1617,
+    "index": 6.112921,
+    "timestamp": "2026-12-19T09:13:52.866Z"
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Langgraph",
+    "language": "Multi",
+    "type": "AI",
+    "repo": "langchain-ai/langgraph",
+    "npm": null,
+    "nuget": null,
+    "rubygems": null,
+    "crates": null,
+    "pypi": null,
+    "maven": null,
+    "stars": 46503,
+    "forks": 8103,
+    "contributors_count": 297,
+    "closed_issues": 1497,
+    "avg_pr_merge_days": 0.6396747448979593,
+    "merged_prs_last_6mo": 49,
+    "releases_count": 100,
+    "release_frequency_per_year": 165.5295262668286,
+    "stackoverflow_total_questions": 143,
+    "stackoverflow_recent_questions_last_6mo": 1,
+    "discussions_count": 0,
+    "discussions_recent_activity_last_6mo": 0,
+    "weekly_downloads": 0,
+    "dependents": 48598,
+    "index": 5.722933,
+    "timestamp": "2026-12-19T09:15:31.080Z"
+  }
+]

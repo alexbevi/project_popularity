@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Microsoft Semantic Kernel",
+    "language": "Multi",
+    "type": "AI",
+    "repo": "microsoft/semantic-kernel",
+    "npm": null,
+    "nuget": null,
+    "rubygems": null,
+    "crates": null,
+    "pypi": null,
+    "maven": null,
+    "stars": 28898,
+    "forks": 4931,
+    "contributors_count": 480,
+    "closed_issues": 0,
+    "avg_pr_merge_days": 7.594901993727597,
+    "merged_prs_last_6mo": 62,
+    "releases_count": 100,
+    "release_frequency_per_year": 57.35647146250369,
+    "stackoverflow_total_questions": 58,
+    "stackoverflow_recent_questions_last_6mo": 0,
+    "discussions_count": 30,
+    "discussions_recent_activity_last_6mo": 0,
+    "weekly_downloads": 0,
+    "dependents": 2986,
+    "index": 5.026269,
+    "timestamp": "2026-12-19T09:15:06.157Z"
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Parse Server SDK",
+    "language": "JavaScript",
+    "type": "Framework",
+    "repo": "parse-community/Parse-SDK-JS",
+    "npm": "parse",
+    "nuget": null,
+    "rubygems": null,
+    "crates": null,
+    "pypi": null,
+    "maven": null,
+    "stars": 1340,
+    "forks": 598,
+    "contributors_count": 120,
+    "closed_issues": 0,
+    "avg_pr_merge_days": 0.3913976240391335,
+    "merged_prs_last_6mo": 53,
+    "releases_count": 100,
+    "release_frequency_per_year": 35.66332011320688,
+    "stackoverflow_total_questions": 1835,
+    "stackoverflow_recent_questions_last_6mo": 0,
+    "discussions_count": 0,
+    "discussions_recent_activity_last_6mo": 0,
+    "weekly_downloads": 128898,
+    "dependents": 0,
+    "index": 4.172044,
+    "timestamp": "2026-12-19T09:15:27.630Z"
+  }
+]

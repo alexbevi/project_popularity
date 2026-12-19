@@ -1,0 +1,30 @@
+[
+  {
+    "name": "MongoDB.Driver",
+    "language": "C#",
+    "type": "Driver",
+    "repo": "mongodb/mongo-csharp-driver",
+    "npm": null,
+    "nuget": "MongoDB.Driver",
+    "rubygems": null,
+    "crates": null,
+    "pypi": null,
+    "maven": null,
+    "stars": 3247,
+    "forks": 1264,
+    "contributors_count": 156,
+    "closed_issues": 0,
+    "avg_pr_merge_days": 4.314309495665877,
+    "merged_prs_last_6mo": 94,
+    "releases_count": 100,
+    "release_frequency_per_year": 10.131400062109307,
+    "stackoverflow_total_questions": 2705,
+    "stackoverflow_recent_questions_last_6mo": 0,
+    "discussions_count": 0,
+    "discussions_recent_activity_last_6mo": 0,
+    "weekly_downloads": 9104060,
+    "dependents": 89061,
+    "index": 7.21375,
+    "timestamp": "2026-12-19T09:13:43.353Z"
+  }
+]

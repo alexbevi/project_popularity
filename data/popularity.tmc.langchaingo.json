@@ -1,0 +1,30 @@
+[
+  {
+    "name": "langchaingo",
+    "language": "Go",
+    "type": "AI",
+    "repo": "tmc/langchaingo",
+    "npm": null,
+    "nuget": null,
+    "rubygems": null,
+    "crates": null,
+    "pypi": null,
+    "maven": null,
+    "stars": 9832,
+    "forks": 1182,
+    "contributors_count": 190,
+    "closed_issues": 0,
+    "avg_pr_merge_days": 6.264705264857881,
+    "merged_prs_last_6mo": 28,
+    "releases_count": 25,
+    "release_frequency_per_year": 8.32428618248894,
+    "stackoverflow_total_questions": 0,
+    "stackoverflow_recent_questions_last_6mo": 0,
+    "discussions_count": 30,
+    "discussions_recent_activity_last_6mo": 1,
+    "weekly_downloads": 0,
+    "dependents": 2224,
+    "index": 4.453285,
+    "timestamp": "2026-12-19T09:14:04.030Z"
+  }
+]

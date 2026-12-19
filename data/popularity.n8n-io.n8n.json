@@ -1,0 +1,30 @@
+[
+  {
+    "name": "n8n",
+    "language": "JavaScript",
+    "type": "AI",
+    "repo": "n8n-io/n8n",
+    "npm": "n8n",
+    "nuget": null,
+    "rubygems": null,
+    "crates": null,
+    "pypi": null,
+    "maven": null,
+    "stars": 214631,
+    "forks": 61899,
+    "contributors_count": 914,
+    "closed_issues": 10692,
+    "avg_pr_merge_days": 0.1394083076131687,
+    "merged_prs_last_6mo": 90,
+    "releases_count": 100,
+    "release_frequency_per_year": 810.4231007666733,
+    "stackoverflow_total_questions": 75,
+    "stackoverflow_recent_questions_last_6mo": 1,
+    "discussions_count": 0,
+    "discussions_recent_activity_last_6mo": 0,
+    "weekly_downloads": 171830,
+    "dependents": 1070,
+    "index": 7.170174,
+    "timestamp": "2026-12-19T09:14:50.659Z"
+  }
+]

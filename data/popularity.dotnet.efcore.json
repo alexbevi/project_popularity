@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Entity Framework Core",
+    "language": "C#",
+    "type": "Framework",
+    "repo": "dotnet/efcore",
+    "npm": null,
+    "nuget": "Microsoft.EntityFrameworkCore",
+    "rubygems": null,
+    "crates": null,
+    "pypi": null,
+    "maven": null,
+    "stars": 14828,
+    "forks": 3487,
+    "contributors_count": 542,
+    "closed_issues": 21540,
+    "avg_pr_merge_days": 4.025339218873128,
+    "merged_prs_last_6mo": 94,
+    "releases_count": 100,
+    "release_frequency_per_year": 34.32087600323058,
+    "stackoverflow_total_questions": 23567,
+    "stackoverflow_recent_questions_last_6mo": 26,
+    "discussions_count": 0,
+    "discussions_recent_activity_last_6mo": 0,
+    "weekly_downloads": 55806765,
+    "dependents": 25,
+    "index": 6.29438,
+    "timestamp": "2026-12-19T09:14:38.305Z"
+  }
+]
