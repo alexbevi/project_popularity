@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Apache Beam",
+    "language": "Multi",
+    "type": "Framework",
+    "repo": "apache/beam",
+    "npm": null,
+    "nuget": null,
+    "rubygems": null,
+    "crates": null,
+    "pypi": null,
+    "maven": null,
+    "stars": 8753,
+    "forks": 4820,
+    "contributors_count": 2086,
+    "closed_issues": 0,
+    "avg_pr_merge_days": 1.4385730630055344,
+    "merged_prs_last_6mo": 87,
+    "releases_count": 64,
+    "release_frequency_per_year": 8.746587207838006,
+    "stackoverflow_total_questions": 4857,
+    "stackoverflow_recent_questions_last_6mo": 0,
+    "discussions_count": 0,
+    "discussions_recent_activity_last_6mo": 0,
+    "weekly_downloads": 0,
+    "dependents": 9739,
+    "index": 4.987702,
+    "timestamp": "2026-12-26T09:59:55.302Z"
+  }
+]

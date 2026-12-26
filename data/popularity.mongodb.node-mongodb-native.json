@@ -1,0 +1,30 @@
+[
+  {
+    "name": "node-mongodb-native",
+    "language": "JavaScript",
+    "type": "Driver",
+    "repo": "mongodb/node-mongodb-native",
+    "npm": "mongodb",
+    "nuget": null,
+    "rubygems": null,
+    "crates": null,
+    "pypi": null,
+    "maven": null,
+    "stars": 10180,
+    "forks": 1832,
+    "contributors_count": 498,
+    "closed_issues": 0,
+    "avg_pr_merge_days": 5.89464586548354,
+    "merged_prs_last_6mo": 72,
+    "releases_count": 100,
+    "release_frequency_per_year": 18.445901363223047,
+    "stackoverflow_total_questions": 175153,
+    "stackoverflow_recent_questions_last_6mo": 6,
+    "discussions_count": 0,
+    "discussions_recent_activity_last_6mo": 0,
+    "weekly_downloads": 20188534,
+    "dependents": 5740263,
+    "index": 8.377069,
+    "timestamp": "2026-12-26T09:59:30.090Z"
+  }
+]

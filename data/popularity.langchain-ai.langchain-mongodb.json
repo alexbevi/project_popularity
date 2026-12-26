@@ -1,0 +1,30 @@
+[
+  {
+    "name": "langchain-mongodb",
+    "language": "Python",
+    "type": "AI",
+    "repo": "langchain-ai/langchain-mongodb",
+    "npm": null,
+    "nuget": null,
+    "rubygems": null,
+    "crates": null,
+    "pypi": "langchain",
+    "maven": null,
+    "stars": 126,
+    "forks": 83,
+    "contributors_count": 24,
+    "closed_issues": 0,
+    "avg_pr_merge_days": 3.598155450837744,
+    "merged_prs_last_6mo": 84,
+    "releases_count": 42,
+    "release_frequency_per_year": 20.31130431072762,
+    "stackoverflow_total_questions": 1973,
+    "stackoverflow_recent_questions_last_6mo": 5,
+    "discussions_count": 0,
+    "discussions_recent_activity_last_6mo": 0,
+    "weekly_downloads": 42284148,
+    "dependents": 1305,
+    "index": 5.733282,
+    "timestamp": "2026-12-26T10:00:14.252Z"
+  }
+]

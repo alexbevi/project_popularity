@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Hangfire",
+    "language": "C#",
+    "type": "Library",
+    "repo": "HangfireIO/Hangfire",
+    "npm": null,
+    "nuget": "Hangfire",
+    "rubygems": null,
+    "crates": null,
+    "pypi": null,
+    "maven": null,
+    "stars": 10157,
+    "forks": 1751,
+    "contributors_count": 186,
+    "closed_issues": 0,
+    "avg_pr_merge_days": 18.4297642376966,
+    "merged_prs_last_6mo": 10,
+    "releases_count": 100,
+    "release_frequency_per_year": 10.268596878443645,
+    "stackoverflow_total_questions": 1361,
+    "stackoverflow_recent_questions_last_6mo": 1,
+    "discussions_count": 0,
+    "discussions_recent_activity_last_6mo": 0,
+    "weekly_downloads": 2206417,
+    "dependents": 11920,
+    "index": 6.606822,
+    "timestamp": "2026-12-26T10:00:03.200Z"
+  }
+]

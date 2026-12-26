@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Sails",
+    "language": "JavaScript",
+    "type": "Framework",
+    "repo": "balderdashy/sails",
+    "npm": "sails",
+    "nuget": null,
+    "rubygems": null,
+    "crates": null,
+    "pypi": null,
+    "maven": null,
+    "stars": 22771,
+    "forks": 1909,
+    "contributors_count": 290,
+    "closed_issues": 0,
+    "avg_pr_merge_days": 39.91410699254449,
+    "merged_prs_last_6mo": 0,
+    "releases_count": 44,
+    "release_frequency_per_year": 4.216005921803684,
+    "stackoverflow_total_questions": 6549,
+    "stackoverflow_recent_questions_last_6mo": 0,
+    "discussions_count": 0,
+    "discussions_recent_activity_last_6mo": 0,
+    "weekly_downloads": 49417,
+    "dependents": 27635,
+    "index": 6.0956,
+    "timestamp": "2026-12-26T10:01:09.730Z"
+  }
+]

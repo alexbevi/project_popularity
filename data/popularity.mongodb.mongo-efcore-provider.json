@@ -1,0 +1,30 @@
+[
+  {
+    "name": "mongo-efcore-provider",
+    "language": "C#",
+    "type": "Framework",
+    "repo": "mongodb/mongo-efcore-provider",
+    "npm": null,
+    "nuget": "MongoDB.EntityFrameworkCore",
+    "rubygems": null,
+    "crates": null,
+    "pypi": null,
+    "maven": null,
+    "stars": 396,
+    "forks": 47,
+    "contributors_count": 14,
+    "closed_issues": 0,
+    "avg_pr_merge_days": 7.401872895622893,
+    "merged_prs_last_6mo": 88,
+    "releases_count": 46,
+    "release_frequency_per_year": 17.61695948925864,
+    "stackoverflow_total_questions": 175153,
+    "stackoverflow_recent_questions_last_6mo": 6,
+    "discussions_count": 0,
+    "discussions_recent_activity_last_6mo": 0,
+    "weekly_downloads": 47762,
+    "dependents": 1260,
+    "index": 5.016561,
+    "timestamp": "2026-12-26T10:00:28.617Z"
+  }
+]

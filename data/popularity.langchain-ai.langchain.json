@@ -1,0 +1,30 @@
+[
+  {
+    "name": "langchain",
+    "language": "Python",
+    "type": "AI",
+    "repo": "langchain-ai/langchain",
+    "npm": null,
+    "nuget": null,
+    "rubygems": null,
+    "crates": null,
+    "pypi": "langchain",
+    "maven": null,
+    "stars": 151196,
+    "forks": 25391,
+    "contributors_count": 3758,
+    "closed_issues": 0,
+    "avg_pr_merge_days": 0.4179934764309765,
+    "merged_prs_last_6mo": 33,
+    "releases_count": 100,
+    "release_frequency_per_year": 488.6620542710082,
+    "stackoverflow_total_questions": 1973,
+    "stackoverflow_recent_questions_last_6mo": 5,
+    "discussions_count": 4,
+    "discussions_recent_activity_last_6mo": 3,
+    "weekly_downloads": 42284148,
+    "dependents": 290162,
+    "index": 8.686209,
+    "timestamp": "2026-12-26T09:59:57.721Z"
+  }
+]

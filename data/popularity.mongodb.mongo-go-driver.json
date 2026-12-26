@@ -1,0 +1,30 @@
+[
+  {
+    "name": "mongo-go-driver",
+    "language": "Go",
+    "type": "Driver",
+    "repo": "mongodb/mongo-go-driver",
+    "npm": null,
+    "nuget": null,
+    "rubygems": null,
+    "crates": null,
+    "pypi": null,
+    "maven": null,
+    "stars": 8543,
+    "forks": 954,
+    "contributors_count": 196,
+    "closed_issues": 0,
+    "avg_pr_merge_days": 4.081336226851851,
+    "merged_prs_last_6mo": 80,
+    "releases_count": 100,
+    "release_frequency_per_year": 17.374822720385335,
+    "stackoverflow_total_questions": 0,
+    "stackoverflow_recent_questions_last_6mo": 0,
+    "discussions_count": 0,
+    "discussions_recent_activity_last_6mo": 0,
+    "weekly_downloads": 0,
+    "dependents": 105079,
+    "index": 5.3239,
+    "timestamp": "2026-12-26T10:00:28.886Z"
+  }
+]

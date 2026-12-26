@@ -1,0 +1,30 @@
+[
+  {
+    "name": "doctrine-mongodb-odm",
+    "language": "PHP",
+    "type": "ODM",
+    "repo": "doctrine/mongodb-odm",
+    "npm": null,
+    "nuget": null,
+    "rubygems": null,
+    "crates": null,
+    "pypi": null,
+    "maven": null,
+    "stars": 1095,
+    "forks": 511,
+    "contributors_count": 377,
+    "closed_issues": 0,
+    "avg_pr_merge_days": 6.709704989711936,
+    "merged_prs_last_6mo": 70,
+    "releases_count": 100,
+    "release_frequency_per_year": 10.076040394290885,
+    "stackoverflow_total_questions": 0,
+    "stackoverflow_recent_questions_last_6mo": 0,
+    "discussions_count": 0,
+    "discussions_recent_activity_last_6mo": 0,
+    "weekly_downloads": 523088,
+    "dependents": 3158,
+    "index": 5.859955,
+    "timestamp": "2026-12-26T10:00:07.087Z"
+  }
+]

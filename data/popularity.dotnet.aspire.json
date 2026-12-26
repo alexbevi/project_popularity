@@ -1,0 +1,30 @@
+[
+  {
+    "name": ".NET Aspire",
+    "language": "C#",
+    "type": "Framework",
+    "repo": "dotnet/aspire",
+    "npm": null,
+    "nuget": null,
+    "rubygems": null,
+    "crates": null,
+    "pypi": null,
+    "maven": null,
+    "stars": 6499,
+    "forks": 1073,
+    "contributors_count": 356,
+    "closed_issues": 0,
+    "avg_pr_merge_days": 1.8588340822440081,
+    "merged_prs_last_6mo": 68,
+    "releases_count": 66,
+    "release_frequency_per_year": 21.382812529435608,
+    "stackoverflow_total_questions": 181,
+    "stackoverflow_recent_questions_last_6mo": 3,
+    "discussions_count": 30,
+    "discussions_recent_activity_last_6mo": 24,
+    "weekly_downloads": 0,
+    "dependents": 1612,
+    "index": 4.452094,
+    "timestamp": "2026-12-26T10:00:08.085Z"
+  }
+]

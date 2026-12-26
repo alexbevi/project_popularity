@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Salvo",
+    "language": "Rust",
+    "type": "Framework",
+    "repo": "salvo-rs/salvo",
+    "npm": null,
+    "nuget": null,
+    "rubygems": null,
+    "crates": "salvo",
+    "pypi": null,
+    "maven": null,
+    "stars": 4490,
+    "forks": 276,
+    "contributors_count": 105,
+    "closed_issues": 420,
+    "avg_pr_merge_days": 0.3363508931911709,
+    "merged_prs_last_6mo": 99,
+    "releases_count": 100,
+    "release_frequency_per_year": 30.42902841526614,
+    "stackoverflow_total_questions": 0,
+    "stackoverflow_recent_questions_last_6mo": 0,
+    "discussions_count": 30,
+    "discussions_recent_activity_last_6mo": 0,
+    "weekly_downloads": 0,
+    "dependents": 1255,
+    "index": 4.276329,
+    "timestamp": "2026-12-26T10:00:41.691Z"
+  }
+]

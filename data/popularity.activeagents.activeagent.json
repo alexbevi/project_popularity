@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Active Agents",
+    "language": "Ruby",
+    "type": "AI",
+    "repo": "activeagents/activeagent",
+    "npm": null,
+    "nuget": null,
+    "rubygems": "activeagent",
+    "crates": null,
+    "pypi": null,
+    "maven": null,
+    "stars": 990,
+    "forks": 101,
+    "contributors_count": 50,
+    "closed_issues": 244,
+    "avg_pr_merge_days": 4.662973798266353,
+    "merged_prs_last_6mo": 94,
+    "releases_count": 46,
+    "release_frequency_per_year": 28.94176235553812,
+    "stackoverflow_total_questions": 0,
+    "stackoverflow_recent_questions_last_6mo": 0,
+    "discussions_count": 7,
+    "discussions_recent_activity_last_6mo": 3,
+    "weekly_downloads": 4124,
+    "dependents": 14,
+    "index": 4.104766,
+    "timestamp": "2026-12-26T09:59:28.807Z"
+  }
+]

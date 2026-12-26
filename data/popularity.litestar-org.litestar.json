@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Litestar",
+    "language": "Python",
+    "type": "Framework",
+    "repo": "litestar-org/litestar",
+    "npm": null,
+    "nuget": null,
+    "rubygems": null,
+    "crates": null,
+    "pypi": "litestar",
+    "maven": null,
+    "stars": 8636,
+    "forks": 731,
+    "contributors_count": 313,
+    "closed_issues": 1366,
+    "avg_pr_merge_days": 1.9390234374999997,
+    "merged_prs_last_6mo": 96,
+    "releases_count": 100,
+    "release_frequency_per_year": 25.581695264937448,
+    "stackoverflow_total_questions": 9,
+    "stackoverflow_recent_questions_last_6mo": 0,
+    "discussions_count": 30,
+    "discussions_recent_activity_last_6mo": 0,
+    "weekly_downloads": 452811,
+    "dependents": 2390,
+    "index": 6.299892,
+    "timestamp": "2026-12-26T10:00:46.040Z"
+  }
+]

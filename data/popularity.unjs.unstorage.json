@@ -1,0 +1,30 @@
+[
+  {
+    "name": "unstorage",
+    "language": "JavaScript",
+    "type": "Library",
+    "repo": "unjs/unstorage",
+    "npm": "unstorage",
+    "nuget": null,
+    "rubygems": null,
+    "crates": null,
+    "pypi": null,
+    "maven": null,
+    "stars": 2668,
+    "forks": 227,
+    "contributors_count": 112,
+    "closed_issues": 177,
+    "avg_pr_merge_days": 29.236193214699068,
+    "merged_prs_last_6mo": 23,
+    "releases_count": 78,
+    "release_frequency_per_year": 21.443056874679822,
+    "stackoverflow_total_questions": 0,
+    "stackoverflow_recent_questions_last_6mo": 0,
+    "discussions_count": 3,
+    "discussions_recent_activity_last_6mo": 1,
+    "weekly_downloads": 29216264,
+    "dependents": 421910,
+    "index": 7.333652,
+    "timestamp": "2026-12-26T10:00:53.156Z"
+  }
+]

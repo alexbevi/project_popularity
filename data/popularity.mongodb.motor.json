@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Motor",
+    "language": "Python",
+    "type": "ODM",
+    "repo": "mongodb/motor",
+    "npm": null,
+    "nuget": null,
+    "rubygems": null,
+    "crates": null,
+    "pypi": "motor",
+    "maven": null,
+    "stars": 2522,
+    "forks": 216,
+    "contributors_count": 62,
+    "closed_issues": 0,
+    "avg_pr_merge_days": 1.620833756775068,
+    "merged_prs_last_6mo": 45,
+    "releases_count": 22,
+    "release_frequency_per_year": 4.0567864273976335,
+    "stackoverflow_total_questions": 434,
+    "stackoverflow_recent_questions_last_6mo": 1,
+    "discussions_count": 0,
+    "discussions_recent_activity_last_6mo": 0,
+    "weekly_downloads": 1916020,
+    "dependents": 129291,
+    "index": 6.752297,
+    "timestamp": "2026-12-26T09:59:30.003Z"
+  }
+]

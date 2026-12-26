@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Actix",
+    "language": "Rust",
+    "type": "Framework",
+    "repo": "actix/actix-web",
+    "npm": null,
+    "nuget": null,
+    "rubygems": null,
+    "crates": "actix",
+    "pypi": null,
+    "maven": null,
+    "stars": 25092,
+    "forks": 1950,
+    "contributors_count": 447,
+    "closed_issues": 1609,
+    "avg_pr_merge_days": 0.23007221739969133,
+    "merged_prs_last_6mo": 96,
+    "releases_count": 100,
+    "release_frequency_per_year": 263.1860307977762,
+    "stackoverflow_total_questions": 531,
+    "stackoverflow_recent_questions_last_6mo": 0,
+    "discussions_count": 30,
+    "discussions_recent_activity_last_6mo": 0,
+    "weekly_downloads": 0,
+    "dependents": 75183,
+    "index": 5.670329,
+    "timestamp": "2026-12-26T10:00:29.787Z"
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Agno",
+    "language": "Python",
+    "type": "AI",
+    "repo": "agno-agi/agno",
+    "npm": null,
+    "nuget": null,
+    "rubygems": null,
+    "crates": null,
+    "pypi": "agno",
+    "maven": null,
+    "stars": 43626,
+    "forks": 6498,
+    "contributors_count": 662,
+    "closed_issues": 2476,
+    "avg_pr_merge_days": 1.0226659891598917,
+    "merged_prs_last_6mo": 41,
+    "releases_count": 100,
+    "release_frequency_per_year": 121.30738715921315,
+    "stackoverflow_total_questions": 3,
+    "stackoverflow_recent_questions_last_6mo": 0,
+    "discussions_count": 30,
+    "discussions_recent_activity_last_6mo": 0,
+    "weekly_downloads": 621180,
+    "dependents": 3224,
+    "index": 6.862983,
+    "timestamp": "2026-12-26T09:59:31.107Z"
+  }
+]

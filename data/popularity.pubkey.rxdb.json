@@ -1,0 +1,30 @@
+[
+  {
+    "name": "RxDB",
+    "language": "JavaScript",
+    "type": "Other",
+    "repo": "pubkey/rxdb",
+    "npm": "rxdb",
+    "nuget": null,
+    "rubygems": null,
+    "crates": null,
+    "pypi": null,
+    "maven": null,
+    "stars": 23469,
+    "forks": 1191,
+    "contributors_count": 279,
+    "closed_issues": 908,
+    "avg_pr_merge_days": 0.29650740740740744,
+    "merged_prs_last_6mo": 100,
+    "releases_count": 100,
+    "release_frequency_per_year": 38.9381595382432,
+    "stackoverflow_total_questions": 47,
+    "stackoverflow_recent_questions_last_6mo": 0,
+    "discussions_count": 0,
+    "discussions_recent_activity_last_6mo": 0,
+    "weekly_downloads": 137573,
+    "dependents": 2156,
+    "index": 6.385215,
+    "timestamp": "2026-12-26T10:00:45.440Z"
+  }
+]

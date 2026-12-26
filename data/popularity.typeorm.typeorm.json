@@ -1,0 +1,30 @@
+[
+  {
+    "name": "typeorm",
+    "language": "JavaScript",
+    "type": "ORM",
+    "repo": "typeorm/typeorm",
+    "npm": "typeorm",
+    "nuget": null,
+    "rubygems": null,
+    "crates": null,
+    "pypi": null,
+    "maven": null,
+    "stars": 36730,
+    "forks": 6749,
+    "contributors_count": 1271,
+    "closed_issues": 8231,
+    "avg_pr_merge_days": 9.83886111111111,
+    "merged_prs_last_6mo": 50,
+    "releases_count": 49,
+    "release_frequency_per_year": 9.161589379246465,
+    "stackoverflow_total_questions": 4667,
+    "stackoverflow_recent_questions_last_6mo": 0,
+    "discussions_count": 15,
+    "discussions_recent_activity_last_6mo": 11,
+    "weekly_downloads": 6462903,
+    "dependents": 433656,
+    "index": 8.012937,
+    "timestamp": "2026-12-26T09:59:37.922Z"
+  }
+]

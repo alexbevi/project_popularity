@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Flowise",
+    "language": "JavaScript",
+    "type": "AI",
+    "repo": "flowiseai/flowise",
+    "npm": "flowise",
+    "nuget": null,
+    "rubygems": null,
+    "crates": null,
+    "pypi": null,
+    "maven": null,
+    "stars": 55621,
+    "forks": 25062,
+    "contributors_count": 331,
+    "closed_issues": 0,
+    "avg_pr_merge_days": 4.6853755587484045,
+    "merged_prs_last_6mo": 27,
+    "releases_count": 85,
+    "release_frequency_per_year": 26.85206578874042,
+    "stackoverflow_total_questions": 18,
+    "stackoverflow_recent_questions_last_6mo": 0,
+    "discussions_count": 30,
+    "discussions_recent_activity_last_6mo": 0,
+    "weekly_downloads": 8042,
+    "dependents": 0,
+    "index": 4.765426,
+    "timestamp": "2026-12-26T09:59:55.266Z"
+  }
+]

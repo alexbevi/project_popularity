@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Spring Boot",
+    "language": "Java",
+    "type": "Framework",
+    "repo": "spring-projects/spring-boot",
+    "npm": null,
+    "nuget": null,
+    "rubygems": null,
+    "crates": null,
+    "pypi": null,
+    "maven": null,
+    "stars": 82100,
+    "forks": 41971,
+    "contributors_count": 1700,
+    "closed_issues": 43850,
+    "avg_pr_merge_days": 2.838204338410991,
+    "merged_prs_last_6mo": 62,
+    "releases_count": 100,
+    "release_frequency_per_year": 36.450767000482216,
+    "stackoverflow_total_questions": 150228,
+    "stackoverflow_recent_questions_last_6mo": 69,
+    "discussions_count": 0,
+    "discussions_recent_activity_last_6mo": 0,
+    "weekly_downloads": 0,
+    "dependents": 20,
+    "index": 4.428196,
+    "timestamp": "2026-12-26T10:00:34.022Z"
+  }
+]
